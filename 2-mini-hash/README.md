@@ -1,8 +1,6 @@
 Jag testade MD5 hashar för lösenord mellan 4 till 9 siffror. CrackStation kunde hitta hashvärdena för lösenorden med upp till 8 siffror, men inte för 9 siffror. Det visar att längre lösenord kan vara svårare att hitta i en färdig databas med förberäknade hashvärden.
 Rainbow tables är förberäknade tabeller som kopplar lösenord till deras hashvärden. Ex CrackStation som använder en databas med kända hashvärden för att försöka identifiera lösenord.
 
-
-
 ## Bonus 1 – Lös SSM-PIN2
 
  Algoritmanalys
@@ -32,3 +30,6 @@ Resultat
 
 Flagga: `cratectf{hashi_bashi_pumpkin_juice}`
 
+### You've been Pwned
+All your ~base~ passwords are belong to ~us~ me
+![Pwned](pwned.png)
